@@ -1,0 +1,26 @@
+{
+  "name": "js_ts",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "info": "node bai-01-cai-dat/info.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nhle5249/anhtester_js_ts.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/nhle5249/anhtester_js_ts/issues"
+  },
+  "homepage": "https://github.com/nhle5249/anhtester_js_ts#readme",
+  "dependencies": {
+    "playwright": "^1.65.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1"
+  }
+}

@@ -35,11 +35,21 @@ console.log(fullName); // Anh Tester
 console.log(fullName2); // Anh Tester
 
 // Tach chuoi dung split() va lay phan tu trong mang ket qua
-const pageTitle2 = 'Perfex CRM | Anh Tester Demo - Login';
+const pageTitle2 = 'Perfex CRM | Anh Tester Demo - Login - Dashboard';
 const pageTitleArray = pageTitle2.split(' - ');
 
-// ['Perfex CRM | Anh Tester Demo', 'Login']
+// ['Perfex CRM | Anh Tester Demo', 'Login', 'Dashboard']
 console.log(pageTitleArray);
+
+let str1 = pageTitleArray[1];
+console.log(str1); // Login
+let str2 = pageTitleArray[2];
+console.log(str2); // Dashboard
+
+// Compare string
+console.log(str1 === 'Login'); // true
+console.log(str2 === 'Dashboard'); // true
+
 console.log(pageTitleArray[0]);  // Perfex CRM | Anh Tester Demo
 console.log(pageTitleArray[1]);  // Login
 
@@ -52,3 +62,16 @@ console.log(soLuongBanGhi); // 4254
 // Convert to int
 let soLuongBanGhiInt = parseInt(soLuongBanGhi);
 console.log(soLuongBanGhiInt); // 4254
+
+// parseInt vs Number
+
+
+// Operator
+
+let a = 10;
+let b = 5;
+let c = 3;
+
+let tietKiem = 0;
+tietKiem += 2000000;    // tietKiem = tietKiem + 2000000
+console.log(tietKiem);// 2000000        
